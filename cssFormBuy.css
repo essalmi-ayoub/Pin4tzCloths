@@ -1,0 +1,81 @@
+body {
+    background-color: #0e0e0e;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .form-container {
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 0 15px rgba(166, 75, 244, 0.4);
+    max-width: 400px;
+    width: 100%;
+    animation: fadeIn 0.6s ease;
+  }
+  
+  .form-container h1 {
+    text-align: center;
+    color: #a64bf4;
+    margin-bottom: 30px;
+  }
+  
+  form label {
+    display: block;
+    margin: 10px 0 6px;
+    font-size: 16px;
+  }
+  
+  form input,
+  form select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #333;
+    background: #111;
+    color: white;
+    margin-bottom: 20px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  form input:focus,
+  form select:focus {
+    border-color: #a64bf4;
+    box-shadow: 0 0 6px #a64bf4;
+    outline: none;
+  }
+  
+button {
+  background-color: #a340f9;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 30px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  width: 100%;
+  box-shadow: 0 0 15px rgba(163, 64, 249, 0.5);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+  background-color: #8b2ee6;
+  box-shadow: 0 0 25px rgba(163, 64, 249, 0.7);
+}
+
+  
+  /* Animation */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  a{
+    text-decoration: none;
+    color: white;
+  }
+  

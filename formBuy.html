@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buy Product - PIN4TZ CLOTHS</title>
+  <link rel="stylesheet" href="cssFormBuy.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Buy Product</h1>
+    <form action="#" method="post">
+      <label for="quantity">How many items?</label>
+      <input type="number" id="quantity" name="quantity" min="1" max="99" required>
+
+      <label for="color">Choose color:</label>
+      <select id="color" name="color" required>
+        <option value="">Select color</option>
+        <option value="black">Black</option>
+        <option value="white">White</option>
+        <option value="purple">Purple</option>
+        <option value="gray">Gray</option>
+      </select>
+
+      <label for="size">Choose size:</label>
+      <select id="size" name="size" required>
+        <option value="">Select size</option>
+        <option value="XS">XS</option>
+        <option value="S">S</option>
+        <option value="M">M</option>
+        <option value="L">L</option>
+        <option value="XL">XL</option>
+      </select>
+</form>
+
+<form action="success.html" method="post">
+  <button type="submit">Confirm Purchase</button>
+</form>
+
+    
+  </div>
+
+</body>
+</html>

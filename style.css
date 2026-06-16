@@ -1,0 +1,196 @@
+
+  /* Reset some styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0d0d0d; /* Dark background */
+    color: white;
+  }
+  
+  /* Header styles */
+  header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #6a0dad, #2c003e);
+    padding: 20px 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  }
+  
+  .brand h2 {
+    color: #fff;
+    font-size: 28px;
+    letter-spacing: 1.5px;
+  }
+  
+  .navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 30px;
+    padding: 10px 20px;
+    border: 2px solid transparent;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+  }
+  
+  .navbar a:hover {
+    background-color: white;
+    color: #6a0dad;
+    border-color: white;
+    transform: scale(1.05);
+  }
+
+  /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body */
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #0d0d0d;
+    color: white;
+    line-height: 1.6;
+  }
+  
+  /* Hero Section with Fixed Background */
+  .hero {
+    background-image: url('WhatsApp\ Image\ 2025-05-05\ at\ 20.05.08_c2426228.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .hero-overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px 60px;
+    border-radius: 20px;
+  }
+  
+  .brand-name {
+    font-size: 48px;
+    color: #fff;
+    letter-spacing: 3px;
+    text-align: center;
+    font-weight: bold;
+  }
+  
+  /* About Section */
+  .about {
+    padding: 80px 15%;
+    background-color: #1a1a1a;
+    text-align: center;
+  }
+
+  
+  .section-title {
+    font-size: 36px;
+    margin-bottom: 20px;
+    position: relative;
+    display: inline-block;
+    color: white;
+    transition: color 0.5s ease;
+  }
+  
+  .section-title:hover {
+    color: #a64bf4;
+  }
+  
+  .about-text {
+    font-size: 18px;
+    color: #ddd;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: justify;
+  }
+
+/* Footer Section with Background Image */
+.footer {
+    background-image: url('https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=1600&q=80'); /* Replace with your own image if desired */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    position: relative;
+    padding: 60px 20px;
+    text-align: center;
+    overflow: hidden;
+  }
+  
+  /* Overlay for readability */
+  .footer::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.7); /* Dark overlay */
+    z-index: 0;
+  }
+  
+  .footer-content {
+    position: relative;
+    z-index: 1;
+  }
+  
+  .footer-content h3 {
+    font-size: 24px;
+    color: #a64bf4;
+    margin-bottom: 10px;
+  }
+  
+  .footer-content p {
+    font-size: 14px;
+    margin: 5px 0;
+    color: #ccc;
+  }
+  
+  .social-icons {
+    margin-top: 15px;
+  }
+  
+  .social-icons a {
+    margin: 0 10px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+  }
+  
+  .social-icons img {
+    width: 32px;
+    height: 32px;
+    filter: brightness(0) invert(1);
+  }
+  
+  .social-icons a:hover {
+    transform: scale(1.2);
+    filter: brightness(1) saturate(2) hue-rotate(260deg);
+  }
+.logo img {
+  width: 120px;   /* Ajuste selon ton besoin (ex : 100–150px) */
+  height: auto;   /* Pour garder les bonnes proportions */
+  display: block; /* Pour éviter l’espace sous l’image */
+  border-radius:30px ;
+  margin-left: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
